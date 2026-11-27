@@ -10,17 +10,7 @@ if true then return {} end
 -- * override the configuration of LazyVim plugins
 return {
   -- add gruvbox
-  { "ellisonleao/gruvbox.nvim" },
-
-  -- Configure LazyVim to load gruvbox
-  {
-    "LazyVim/LazyVim",
-    opts = {
-      colorscheme = "gruvbox",
-    },
-  },
-
-  -- change trouble config
+   -- change trouble config
   {
     "folke/trouble.nvim",
     -- opts will be merged with the parent spec
@@ -123,6 +113,7 @@ return {
         "bash",
         "html",
         "javascript",
+        "java",
         "json",
         "lua",
         "markdown",
